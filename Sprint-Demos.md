@@ -1,6 +1,6 @@
-# Welcome to the chat-with-your-data-solution-accelerator wiki!
+# Sprint Demos!
 
-Sprint Demos - 20/03/2024
+20/03/2024
 
 | Who | What |
 |----|----|
