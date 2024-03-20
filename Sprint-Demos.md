@@ -1,4 +1,5 @@
 # 20/03/2024
+Goal: Create the scaffolding for robust testing for future sprints.
 
 | Who | What |
 |----|----|
