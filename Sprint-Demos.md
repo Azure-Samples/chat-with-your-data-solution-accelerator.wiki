@@ -7,3 +7,12 @@ Goal: Create the scaffolding for robust testing for future sprints.
 | Komal | Poetry |
 | Adam | Functional Testing |
 | Bhavana | UI Testing |
+
+
+# 27/03/2024
+Goal: Continue on scaffolding and making the accelerator stable 
+
+| Who | What |
+|----|----|
+| Chinedum | |
+| Bhavana | E2E Testing |
