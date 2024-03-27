@@ -5,6 +5,8 @@ Goal: UI tests, making the accelerator stable and introduce Containers
 |----|----|
 | Chinedum | |
 | Bhavana | E2E Testing |
+| Ross | Code vs Containers |
+
 
 # 20/03/2024
 Goal: Create the scaffolding for robust testing for future sprints.
