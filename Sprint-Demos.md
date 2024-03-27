@@ -3,7 +3,7 @@ Goal: UI tests, making the accelerator stable and introduce Containers
 
 | Who | What |
 |----|----|
-| Bhavana | E2E Testing |
+| Bhavana | UI Testing |
 | Ross | Code vs Containers |
 | Chinedum | Debugging Teams|
 
