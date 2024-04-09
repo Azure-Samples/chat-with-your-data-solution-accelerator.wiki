@@ -1,3 +1,11 @@
+# 10/04/2024
+Goal: ?
+
+| Who | What |
+|----|----|
+| Adam | Workbook |
+| | |
+
 # 27/03/2024
 Goal: UI tests, making the accelerator stable and introduce Containers
 
