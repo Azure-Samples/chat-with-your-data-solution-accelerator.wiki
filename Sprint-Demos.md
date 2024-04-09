@@ -1,5 +1,5 @@
 # 10/04/2024
-Goal: ?
+Goal: Introduce Observability. Align On your Data Prompts and start work on Speech to Text
 
 | Who | What |
 |----|----|
