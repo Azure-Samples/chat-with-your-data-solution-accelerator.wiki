@@ -5,6 +5,7 @@ Goal: ?
 |----|----|
 | Adam | Workbook |
 | Tanya | RBAC bugfix |
+| Chinedum | Application Insights |
 
 # 27/03/2024
 Goal: UI tests, making the accelerator stable and introduce Containers
