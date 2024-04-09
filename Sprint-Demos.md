@@ -4,7 +4,7 @@ Goal: ?
 | Who | What |
 |----|----|
 | Adam | Workbook |
-| | |
+| Tanya | RBAC bugfix |
 
 # 27/03/2024
 Goal: UI tests, making the accelerator stable and introduce Containers
