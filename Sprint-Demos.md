@@ -4,6 +4,7 @@ Goal: Introduce Observability. Align On your Data Prompts and start work on Spee
 | Who | What |
 |----|----|
 | Adam | Workbook |
+| Prashant | Integrated Vectorisation |
 | Tanya | RBAC bugfix |
 | Chinedum | Application Insights |
 
