@@ -1,3 +1,14 @@
+# 17/04/2024
+Goal: Enhancing Search with Integrated Vectorisation and Semantic Search . 
+
+| Who | What |
+|----|----|
+
+
+
+
+
+
 # 10/04/2024
 Goal: Introduce Observability. Align On your Data Prompts and start work on Speech to Text
 
