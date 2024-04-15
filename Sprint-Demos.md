@@ -3,7 +3,7 @@ Goal: Enhancing Search with Integrated Vectorisation and Semantic Search .
 
 | Who | What |
 |----|----|
-
+| Bhavana| Multi-language speech input detection|
 
 
 
