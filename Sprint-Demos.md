@@ -5,6 +5,7 @@ Goal: Enhancing Search with Integrated Vectorisation and Semantic Search .
 |----|----|
 | Bhavana| Multi-language speech input detection|
 | Chinedum | New prompt |
+| Komal | Resource creation via code for Integrated Vectorization |
 
 
 
