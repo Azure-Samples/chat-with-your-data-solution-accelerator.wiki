@@ -1,3 +1,13 @@
+# 24/04/2024
+Goal:  
+
+| Who | What |
+|----|----|
+| Bhavana| |
+| Chinedum |  |
+| Komal |  |
+|Adam |  |
+
 # 17/04/2024
 Goal: Enhancing Search with Integrated Vectorisation and Semantic Search . 
 
