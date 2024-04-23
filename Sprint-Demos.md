@@ -5,7 +5,7 @@ Goal:
 |----|----|
 | Bhavana| |
 | Chinedum |  |
-| Komal |  |
+| Komal | Integrated Vectorization Explore & Delete pages |
 |Adam |  |
 
 # 17/04/2024
