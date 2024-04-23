@@ -1,5 +1,5 @@
 # 24/04/2024
-Goal:  
+Goal:  Introduce Image Embeddings 
 
 | Who | What |
 |----|----|
