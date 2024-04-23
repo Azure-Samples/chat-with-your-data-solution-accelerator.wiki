@@ -4,7 +4,7 @@ Goal:
 | Who | What |
 |----|----|
 | Bhavana| |
-| Chinedum |  |
+| Chinedum | Reset configuration |
 | Komal | Integrated Vectorization Explore & Delete pages |
 |Adam | Computer Vision |
 
