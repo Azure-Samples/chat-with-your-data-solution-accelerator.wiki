@@ -6,7 +6,7 @@ Goal:
 | Bhavana| |
 | Chinedum |  |
 | Komal | Integrated Vectorization Explore & Delete pages |
-|Adam |  |
+|Adam | Computer Vision |
 
 # 17/04/2024
 Goal: Enhancing Search with Integrated Vectorisation and Semantic Search . 
