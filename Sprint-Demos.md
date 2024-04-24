@@ -3,7 +3,6 @@ Goal:  Introduce Image Embeddings
 
 | Who | What |
 |----|----|
-| Bhavana| |
 | Chinedum | Reset configuration |
 | Komal | Integrated Vectorization Explore & Delete pages |
 |Adam | Computer Vision |
