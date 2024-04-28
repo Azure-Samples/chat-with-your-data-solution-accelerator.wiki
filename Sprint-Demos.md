@@ -1,3 +1,14 @@
+# 01/05/2024
+Goal: Working to implement Integrated Vectorisation , enhance search capabilities by introducing Vision search and semantic kernel . 
+
+| Who | What |
+|----|----|
+| Chinedum |  |
+| Komal |  |
+|Adam |  |
+| Bhavana| |
+
+
 # 24/04/2024
 Goal:  Introduce Image Embeddings 
 
