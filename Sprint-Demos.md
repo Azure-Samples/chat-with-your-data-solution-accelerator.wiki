@@ -1,5 +1,5 @@
 # 01/05/2024
-Goal: Working to implement Integrated Vectorisation , enhance search capabilities by introducing Vision search and semantic kernel . 
+Goal: Working to implement Integrated Vectorization , enhance search capabilities by introducing Vision search and semantic kernel . 
 
 | Who | What |
 |----|----|
