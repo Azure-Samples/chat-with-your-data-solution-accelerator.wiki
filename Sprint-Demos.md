@@ -3,10 +3,10 @@ Goal: Working to implement Integrated Vectorization , enhance search capabilitie
 
 | Who | What |
 |----|----|
-| Chinedum |  |
 | Komal |  |
 |Adam |  |
 | Bhavana| |
+| Chinedum | Semantic Kernel |
 
 
 # 24/04/2024
