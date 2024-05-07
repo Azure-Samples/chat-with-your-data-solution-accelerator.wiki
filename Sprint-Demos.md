@@ -1,3 +1,16 @@
+# 08/05/2024
+Goal: Continue to deliver on P0 tasks .  
+
+| Who | What |
+|----|----|
+| Komal |  |
+| Adam | |
+| Bhavana| |
+| Chinedum |  |
+
+
+
+
 # 01/05/2024
 Goal: Working to implement Integrated Vectorization , enhance search capabilities by introducing Vision search and semantic kernel . 
 
