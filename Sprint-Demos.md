@@ -4,12 +4,8 @@ Goal: Continue to deliver on P0 tasks .
 | Who | What |
 |----|----|
 | Komal | Admin pages changes for IV  |
-| Adam | |
-| Bhavana| |
-| Chinedum |  |
+| Bhavana| Ingest Data code Changes |
 | Frances | Versioning  |
-
-
 
 
 # 01/05/2024
