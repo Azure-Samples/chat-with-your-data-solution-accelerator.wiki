@@ -6,6 +6,7 @@ Goal: Continue to deliver on P0 tasks .
 | Komal | Admin pages changes for IV  |
 | Bhavana| Code Changes to support IV |
 | Frances | Versioning  |
+| Adam | Remove Langchain from Index Creation |
 
 
 # 01/05/2024
