@@ -4,7 +4,7 @@ Goal: Continue to deliver on P0 tasks .
 | Who | What |
 |----|----|
 | Komal | Admin pages changes for IV  |
-| Bhavana| Ingest Data code Changes |
+| Bhavana| Code Changes to support IV |
 | Frances | Versioning  |
 
 
