@@ -3,7 +3,7 @@ Goal: Continue to deliver on P0 tasks .
 
 | Who | What |
 |----|----|
-| Komal |  |
+| Komal | Admin pages changes for IV  |
 | Adam | |
 | Bhavana| |
 | Chinedum |  |
