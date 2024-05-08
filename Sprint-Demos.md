@@ -7,6 +7,7 @@ Goal: Continue to deliver on P0 tasks .
 | Adam | |
 | Bhavana| |
 | Chinedum |  |
+| Frances | Versioning  |
 
 
 
