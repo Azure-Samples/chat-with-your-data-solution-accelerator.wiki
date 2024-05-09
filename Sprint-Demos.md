@@ -1,3 +1,15 @@
+# 15/05/2024
+Goal: 
+
+| Who | What |
+|----|----|
+| Komal |  |
+| Bhavana|  |
+| Frances |   |
+| Adam |  |
+
+
+
 # 08/05/2024
 Goal: Continue to deliver on P0 tasks .  
 
