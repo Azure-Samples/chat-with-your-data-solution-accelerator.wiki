@@ -3,7 +3,7 @@ Goal:
 
 | Who | What |
 |----|----|
-| Komal |  |
+| Komal | E2E Integrated Vectorisation with Reprocess |
 | Bhavana|  |
 | Frances |   |
 | Adam |  |
