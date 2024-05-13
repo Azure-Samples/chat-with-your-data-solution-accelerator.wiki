@@ -1,4 +1,14 @@
-**Next rotation:** 14th May 2024
+## Work Streams
+
+* Image: Adam & Chinedum
+* Delete: Liam (Solo)
+* IV: Komal (Solo/Maybe Martyna)
+* Semantic Kernel: Arpit & Bhavana
+* Versioning: Frances
+
+## Pair Stairs
+
+**Next rotation:** 16th May 2024
 
 | **Adam** | **Bhavana** | **Chinedum** | **Komal** | **Arpit** | **Frances** | **Liam** | **Martyna** |              |
 |:--------:|:-----------:|:------------:|:---------:|:---------:|:-----------:|:--------:|:-----------:|--------------|
@@ -11,9 +21,3 @@
 |     -    |      -      |       -      |     -     |     -     |      -      |     1    |      0      | **Liam**     |
 |     -    |      -      |       -      |     -     |     -     |      -      |     -    |      0      | **Martyna**  |
 
-
-Image: Adam & Chinedum
-Delete: Liam (Solo)
-IV: Komal (Solo/Maybe Martyna)
-Semantic Kernel: Arpit & Bhavana
-Versioning: Frances
