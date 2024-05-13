@@ -26,9 +26,7 @@ Goal: Working to implement Integrated Vectorization , enhance search capabilitie
 
 | Who | What |
 |----|----|
-| Komal |  |
 | Adam | Removal of LangChain |
-| Bhavana| |
 | Chinedum | Semantic Kernel |
 
 
