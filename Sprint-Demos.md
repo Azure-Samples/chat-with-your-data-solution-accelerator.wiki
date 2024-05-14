@@ -6,7 +6,7 @@ Goal:
 | Komal | E2E Integrated Vectorisation with Reprocess |
 | Bhavana|  |
 | Frances |   |
-| Adam |  |
+| Adam | Computer Vision Embeddings |
 
 
 
