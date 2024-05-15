@@ -6,6 +6,7 @@ Goal: Close down outstanding issues and start to prepare for off-boarding
 | Komal | E2E Integrated Vectorisation with Reprocess |
 | Adam | Computer Vision Embeddings |
 | Bhavana| Update on Speech To Text Evaluation |
+| Arpit| Update on PEP8 compliance |
 
 # 08/05/2024
 Goal: Continue to deliver on P0 tasks .  
