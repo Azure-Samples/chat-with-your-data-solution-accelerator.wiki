@@ -1,14 +1,11 @@
 # 15/05/2024
-Goal: 
+Goal: Close down outstanding issues and start to prepare for off-boarding
 
 | Who | What |
 |----|----|
 | Komal | E2E Integrated Vectorisation with Reprocess |
-| Bhavana|  |
-| Frances |   |
 | Adam | Computer Vision Embeddings |
-
-
+| Bhavana| Update on Speech To Text Evaluation |
 
 # 08/05/2024
 Goal: Continue to deliver on P0 tasks .  
