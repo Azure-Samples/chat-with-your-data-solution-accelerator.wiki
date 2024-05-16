@@ -2,7 +2,7 @@
 
 * **Image:** Adam & Chinedum
 * **Delete:** Liam (Solo)
-* **IV:** Komal (Solo/Maybe Martyna)
+* **IV:** Komal (Solo)
 * **Semantic Kernel:** Arpit & Bhavana
 * **Versioning:** Frances
 
