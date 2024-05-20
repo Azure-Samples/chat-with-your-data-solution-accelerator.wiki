@@ -1,3 +1,15 @@
+# 22/05/2024
+Goal: 
+
+| Who | What |
+|----|----|
+| Komal |  |
+| Adam |  |
+| Bhavana|  |
+| Arpit|  |
+
+
+
 # 15/05/2024
 Goal: Close down outstanding issues and start to prepare for off-boarding
 
