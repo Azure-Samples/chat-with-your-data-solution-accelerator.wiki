@@ -4,7 +4,7 @@ Goal:
 | Who | What |
 |----|----|
 | Komal |  |
-| Adam |  |
+| Adam | Prompt flow  |
 | Bhavana|  |
 | Arpit|  |
 
