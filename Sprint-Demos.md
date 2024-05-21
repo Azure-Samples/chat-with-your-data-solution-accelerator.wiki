@@ -7,6 +7,7 @@ Goal:
 | Adam | Prompt flow  |
 | Bhavana|  |
 | Arpit + Liam | Custom endpoint switch  |
+| Chinedum | GPT-4 vision |
 
 
 
