@@ -1,19 +1,20 @@
 ## Work Streams
 
-* **Image:** Chinedum
-* **IV:** Komal + Martyna
+* **Image + Versioning:** Chinedum + Frances
+* **Something new:** Komal + Martyna
 * **Endpoint Switching:** Arpit + Liam
-* **Versioning + Prompt Flow:** Frances + Adam
+* **Prompt Flow:** Adam
 
 ## Pair Stairs
 
-**Next rotation:** 21st May 2024
+**Next rotation:** None
+
 
 | **Adam** | **Bhavana** | **Chinedum** | **Komal** | **Arpit** | **Frances** | **Liam** | **Martyna** |              |
 |:--------:|:-----------:|:------------:|:---------:|:---------:|:-----------:|:--------:|:-----------:|--------------|
-|     0    |      0      |       1      |     0     |     0     |      1      |     0    |      0      | **Adam**     |
+|     1    |      0      |       1      |     0     |     0     |      1      |     0    |      0      | **Adam**     |
 |     -    |      0      |       0      |     1     |     1     |      0      |     0    |      0      | **Bhavana**  |
-|     -    |      -      |       0      |     0     |     0     |      0      |     0    |      0      | **Chinedum** |
+|     -    |      -      |       0      |     0     |     0     |      1      |     0    |      0      | **Chinedum** |
 |     -    |      -      |       -      |     2     |     0     |      0      |     0    |      1      | **Komal**    |
 |     -    |      -      |       -      |     -     |     0     |      0      |     1    |      0      | **Arpit**    |
 |     -    |      -      |       -      |     -     |     -     |      1      |     0    |      0      | **Frances**   |
