@@ -1,5 +1,5 @@
 # 22/05/2024
-Goal: 
+Goal: Close down outstanding issues and start to prepare for off-boarding
 
 | Who | What |
 |----|----|
